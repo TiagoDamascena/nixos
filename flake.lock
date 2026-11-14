@@ -313,11 +313,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1785820248,
-        "narHash": "sha256-DcnG0dWcTEqersNmsDhuTZN088V3SLr/DTibegyVp2M=",
+        "lastModified": 1794697942,
+        "narHash": "sha256-01ZuVzH2wiv0Q2etsYku/qG2mmWv2gnKaAvu5GAxlEg=",
         "owner": "tiagodamascena",
         "repo": "struntuz-topbar",
-        "rev": "f267dc23ac0c17d4f4ef00837915f9b0a2b84415",
+        "rev": "63a63afc68e89601c53448ad7c2d0cb9dacf68ce",
         "type": "github"
       },
       "original": {
