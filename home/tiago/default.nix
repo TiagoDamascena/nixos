@@ -67,6 +67,7 @@
       gimp
       localsend
       github-desktop
+      whatsapp-electron
       # Screenshot tools
       grim
       slurp
