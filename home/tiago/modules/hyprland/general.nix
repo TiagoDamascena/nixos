@@ -18,6 +18,11 @@
         disable_splash_rendering = true;
         focus_on_activate = true;
       };
+
+      # Don't flip the monitor into HDR when a fullscreen app asks for it:
+      # the output runs 8-bit, so the switch blanks the screen and warns
+      # about wide color gamut without 10-bit.
+      render.cm_auto_hdr = 0;
     };
 
     env = [
