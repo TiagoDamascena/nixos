@@ -68,6 +68,7 @@
       localsend
       github-desktop
       whatsapp-electron
+      obs-studio
       # Screenshot tools
       grim
       slurp
